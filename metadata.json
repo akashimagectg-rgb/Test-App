@@ -1,0 +1,6 @@
+{
+  "name": "GlassNotes",
+  "description": "iOS 26 Frosted Glass Note-Taking App with Google Cloud Sync, Markdown support, and local Room database persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
